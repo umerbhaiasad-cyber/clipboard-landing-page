@@ -1,9 +1,9 @@
 /* Mobile first: these styles are for phones, the media query at the end is for desktop. */
 :root {
-  --green: hsl(171, 66%, 44%);
-  --blue: hsl(233, 100%, 69%);
+  --green: hsl(171, 72%, 27%);
+  --blue: hsl(233, 74%, 58%);
   --dark: hsl(210, 10%, 33%);
-  --grey: hsl(201, 11%, 66%);
+  --grey: hsl(201, 11%, 40%);
   --light: #f5f6f7;
 }
 
@@ -19,7 +19,7 @@ body {
   overflow-x: hidden;
 }
 
-img { display: block; max-width: 100%; }
+img { display: block; max-width: 100%; height: auto; }
 ul { list-style: none; }
 a { color: inherit; text-decoration: none; }
 a:focus-visible { outline: 3px solid var(--dark); outline-offset: 3px; }
@@ -82,7 +82,7 @@ h3 { font-size: 1.375rem; margin-bottom: 0.75rem; }
   align-items: center;
   gap: 3.5rem;
   padding: 8rem 1rem 0;
-  color: #9eaab1;
+  color: var(--grey);
   font-family: Arial, Helvetica, sans-serif;
   line-height: 1.1;
 }
@@ -92,7 +92,7 @@ h3 { font-size: 1.375rem; margin-bottom: 0.75rem; }
   font-weight: 900;
   font-family: Georgia, serif;
   color: transparent;
-  background: repeating-linear-gradient(#9eaab1 0 3px, transparent 3px 5px);
+  background: repeating-linear-gradient(var(--grey) 0 3px, transparent 3px 5px);
   -webkit-background-clip: text;
   background-clip: text;
 }
@@ -104,7 +104,7 @@ h3 { font-size: 1.375rem; margin-bottom: 0.75rem; }
   background:
     linear-gradient(#fff, #fff) center / 3px 100% no-repeat,
     linear-gradient(#fff, #fff) center / 100% 3px no-repeat,
-    #9eaab1;
+    var(--grey);
 }
 .brand-hp { text-align: left; font-weight: 700; font-size: 1.05rem; }
 .brand-hp::before { content: ""; display: block; width: 46px; height: 12px; margin-bottom: 6px; border: 3px solid; }
